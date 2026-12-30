@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="sans-serif">
+<rect width="720" height="320" fill="#ffffff"/>
+<text x="360.0" y="18" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Monthly income vs spending</text>
+<line x1="56" y1="284" x2="704" y2="284" stroke="#e5e7eb"/>
+<text x="50" y="288" text-anchor="end" font-size="11" fill="#6b7280">0</text>
+<line x1="56" y1="156" x2="704" y2="156" stroke="#e5e7eb"/>
+<text x="50" y="160" text-anchor="end" font-size="11" fill="#6b7280">10,850</text>
+<line x1="56" y1="28" x2="704" y2="28" stroke="#e5e7eb"/>
+<text x="50" y="32" text-anchor="end" font-size="11" fill="#6b7280">21,700</text>
+<rect x="128" y="66" width="34" height="218" rx="3" fill="#16a34a"/>
+<rect x="166" y="132" width="34" height="152" rx="3" fill="#dc2626"/>
+<text x="164" y="306" text-anchor="middle" font-size="12" fill="#374151">2026-10</text>
+<rect x="344" y="28" width="34" height="256" rx="3" fill="#16a34a"/>
+<rect x="382" y="108" width="34" height="176" rx="3" fill="#dc2626"/>
+<text x="380" y="306" text-anchor="middle" font-size="12" fill="#374151">2026-11</text>
+<rect x="560" y="66" width="34" height="218" rx="3" fill="#16a34a"/>
+<rect x="598" y="131" width="34" height="153" rx="3" fill="#dc2626"/>
+<text x="596" y="306" text-anchor="middle" font-size="12" fill="#374151">2026-12</text>
+<rect x="56" y="288" width="12" height="12" fill="#16a34a"/><text x="73" y="299" font-size="12" fill="#374151">Income</text><rect x="148" y="288" width="12" height="12" fill="#dc2626"/><text x="165" y="299" font-size="12" fill="#374151">Spending</text>
+</svg>
